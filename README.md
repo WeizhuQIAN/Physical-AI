@@ -2,7 +2,7 @@
 
 
 ## Dynamical Systems
-[1] [Learning Population Dynamics with Variational Doob-Wasserstein Flow](https://arxiv.org/pdf/2610.33922)
+[1] [Learning Population Dynamics with Variational Doob-Wasserstein Flow, 2026](https://arxiv.org/pdf/2610.33922)
 
 
 
