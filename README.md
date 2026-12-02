@@ -1,4 +1,4 @@
-# Physical-AI
+# Physical AI
 
 
 ## Dynamical Systems
