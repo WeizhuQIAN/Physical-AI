@@ -3,7 +3,7 @@
 
 
 ## Time Series Modelling
-Uncertainty Quantification for Traffic Forecasting: A Unified Approach[https://ieeexplore.ieee.org/abstract/document/10184566]
+Paper: [Uncertainty Quantification for Traffic Forecasting: A Unified Approach, IEEE TKDE 2024](https://ieeexplore.ieee.org/abstract/document/10184566) [code][https://github.com/WeizhuQIAN/DeepSTUQ_Pytorch]
 
 
 
